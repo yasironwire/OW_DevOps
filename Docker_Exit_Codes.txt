@@ -1,0 +1,9 @@
+While specific applications or scripts may define their own exit code meanings, some common conventions for exit codes are as follows:
+
+Exit Code 0: Success.
+Exit Code 1: General error.
+Exit Code 2: Misuse of shell builtins (e.g., incorrect command syntax).
+Exit Code 126: Command invoked cannot execute (permission problem or not an executable).
+Exit Code 127: Command not found (executable does not exist or not in the PATH).
+Exit Code 128: Invalid argument to exit.
+Exit Codes 129-255: Reserved for specific signals and other conditions.
